@@ -1,0 +1,16 @@
+{
+	"name": "ecolab2",
+	"version": "1.0.0",
+	"description": "Una aplicación web completa para gestionar posts con funcionalidades de listar, crear y eliminar posts usando una API REST.",
+	"main": "script.js",
+	"scripts": {
+		"test": "echo \"Error: no test specified\" && exit 1",
+		"server": "json-server --watch db.json --port 3004"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"devDependencies": {
+		"json-server": "^0.17.4"
+	}
+}

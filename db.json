@@ -1,0 +1,22 @@
+{
+  "posts": [
+    {
+      "id": "2",
+      "title": "ajiaco o sancocho",
+      "description": "no me deja dormir por las noches pensar en esto...",
+      "imageUrl": "https://www.elespectador.com/resizer/cEEih-10JcpzgNE6CT2pIE4jp1I=/arc-anglerfish-arc2-prod-elespectador/public/NUN7U53FXFAEDFUZLPG4YSXNYA.jpeg"
+    },
+    {
+      "id": "3",
+      "title": "Epa colombia todavia no es libre D:",
+      "description": "epa colombia ya va a cumplir 98123 años en la carcel, cuando llegará su día... .",
+      "imageUrl": "https://s.yimg.com/ny/api/res/1.2/CZwNePmn26hNUfzjgUTAvA--/YXBwaWQ9aGlnaGxhbmRlcjt3PTY0MDtoPTQzMw--/https://media.zenfs.com/en/homerun/feed_manager_auto_publish_494/4df113e681b340d1e255a83fd33e2356"
+    },
+    {
+      "id": "10c2",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1xI1LqxCGglcQZVVo_XEg-9r1zZ4tZfDE3A&s",
+      "title": "ouyea",
+      "description": "oye ._."
+    }
+  ]
+}

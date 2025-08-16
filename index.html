@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>posts app</title>
+		<link rel="stylesheet" href="styles.css" />
+	</head>
+	<body>
+		<div class="container">
+			<header>
+				<h1>Batallas epicas del rap</h1>
+				<button id="createPostBtn" class="btn btn-primary">+ post</button>
+			</header>
+
+			<main id="mainContent">
+
+				<div id="postsView" class="posts-container">
+					<div id="postsList" class="posts-grid">
+
+					</div>
+				</div>
+
+
+				<div id="createView" class="create-form" style="display: none">
+					<h2>+ post</h2>
+					<form id="createPostForm">
+						<div class="form-group">
+							<label for="imageUrl">link d la foto:</label>
+							<input type="url" id="imageUrl" name="imageUrl" required />
+						</div>
+						<div class="form-group">
+							<label for="title">titulo:</label>
+							<input type="text" id="title" name="title" required />
+						</div>
+						<div class="form-group">
+							<label for="description">no se:</label>
+							<textarea id="description" name="description" required></textarea>
+						</div>
+						<div class="form-buttons">
+							<button type="submit" class="btn btn-primary">+ post</button>
+							<button type="button" id="backToListBtn" class="btn btn-secondary">ver postss</button>
+						</div>
+					</form>
+				</div>
+			</main>
+		</div>
+
+		<script src="script.js"></script>
+	</body>
+</html>
